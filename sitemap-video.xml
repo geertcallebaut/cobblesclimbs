@@ -181,4 +181,16 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+
+  <url>
+    <loc>https://www.cobblesclimbs.com/stories/monsieur-paris-roubaix-a-legend-out-of-necessity-roger-de-vlaeminck.html</loc>
+    <video:video>
+      <video:title>Monsieur Paris-Roubaix, a legend out of necessity | Roger De Vlaeminck</video:title>
+      <video:description>Roger De Vlaeminck didn&apos;t become a cycling legend by following the rules. He left school at 14, found his way out through racing, and became one of the most feared riders of his generation. Four times a winner of Paris-Roubaix, a master of the cobbles and mud and a rival who refused to play by anyone else&apos;s rules. Known as the Gypsy, Sandokan, a cowboy or bohemian, De Vlaeminck built a reputation as the bad boy of the peloton. But what was the man behind those labels really like? In this rare archival interview, he talks about his character, his life in Italy, his rivals, and the image he wanted the world to see. A portrait of Monsieur Paris-Roubaix — and perhaps of the man behind the legend.</video:description>
+      <video:thumbnail_loc>https://img.youtube.com/vi/OhG2PKT87hU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:player_loc>https://www.youtube.com/embed/OhG2PKT87hU</video:player_loc>
+      <video:publication_date>2026-11-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
