@@ -8,6 +8,15 @@
       "lat": 50.868161,
       "lon": 3.6029,
       "active": true
+    },
+    {
+      "name": "Vélomont",
+      "text": "Where the road ends, the adventure begins. Ride the hills, forests and hidden trails of Flanders with a mountain bike from Vélomont.",
+      "url": "https://velomont.be/",
+      "logo": "partners/velomont.png",
+      "lat": 50.735469,
+      "lon": 3.613676,
+      "active": true
     }
   ]
 }
