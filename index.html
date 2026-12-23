@@ -1337,6 +1337,8 @@ function initMap() {
 
 
     archiveData.sectors.slice().sort((a, b) => a.name.localeCompare(b.name)).forEach(s => {
+		// Geen coördinaten = wel op de site, niet op de kaart
+if (s.lat == null || s.lon == null) return;
             const hasVideo = s.yt && s.yt.trim() !== "";
 
             const markerSize = isMobile() ? 11 : 9;
