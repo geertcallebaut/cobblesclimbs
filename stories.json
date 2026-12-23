@@ -156,8 +156,8 @@
     {
       "id": 17,
       "name": "Thanks for riding along",
-      "lat": ,
-      "lon": ,
+      "lat": NULL,
+      "lon": NULL,
       "yt": "vgtCmN2bDZE",
       "upload_date": "2026-12-23",
       "description": ""
