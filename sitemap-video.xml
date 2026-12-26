@@ -193,4 +193,28 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+
+  <url>
+    <loc>https://www.cobblesclimbs.com/stories/cyclocross-was-wild-in-1966.html</loc>
+    <video:video>
+      <video:title>Cyclocross was WILD in 1966</video:title>
+      <video:description>1966. Meulebeke, Flanders. The Belgian cyclocross championships. Eric De Vlaeminck is the man to beat. But he never makes it to the finish: De Vlaeminck abandons, and it is the legendary Albert &apos;Berten&apos; Van Damme, a full-time florist as well as a top athlete, who crosses the line to win his third national title. He would go on to win six national titles in total and one world title.</video:description>
+      <video:thumbnail_loc>https://img.youtube.com/vi/LCcEpBuogZM/maxresdefault.jpg</video:thumbnail_loc>
+      <video:player_loc>https://www.youtube.com/embed/LCcEpBuogZM</video:player_loc>
+      <video:publication_date>2026-12-09</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+
+  <url>
+    <loc>https://www.cobblesclimbs.com/stories/thanks-for-riding-along.html</loc>
+    <video:video>
+      <video:title>Thanks for riding along</video:title>
+      <video:description>Thank you for an unforgettable 2026. You watched, liked, commented, shared and subscribed. This channel exists because of you. We wish you happy holidays and a happy New Year. This year, Cobbles &amp; Climbs became what it is today: cinematic stories from cycling&apos;s hardest classics and legendary riders, restored, subtitled and re-edited from rare archival footage. 2027 brings more legends, more moments that shaped the sport, and more stories from inside and outside the peloton. Here&apos;s a first look at what&apos;s coming.</video:description>
+      <video:thumbnail_loc>https://img.youtube.com/vi/vgtCmN2bDZE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:player_loc>https://www.youtube.com/embed/vgtCmN2bDZE</video:player_loc>
+      <video:publication_date>2026-12-23</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
